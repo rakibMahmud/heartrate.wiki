@@ -1,0 +1,1 @@
+[UML](https://github.com/rakibMahmud/heartrate/blob/main/LICENSE)
